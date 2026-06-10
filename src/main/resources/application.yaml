@@ -18,5 +18,7 @@ spring:
         format_sql: true
         dialect: org.hibernate.dialect.PostgreSQLDialect
 
-  cookie:s
-    secure: ${HTTPS:false}
+  cookie:
+    jwt:
+      name: ${JWT_NAME:jwt_token}
+      secure: ${HTTPS:false}
